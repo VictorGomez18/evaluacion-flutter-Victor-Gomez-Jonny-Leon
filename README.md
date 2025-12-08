@@ -51,7 +51,7 @@ Asegúrate de tener instalado y configurado el **SDK de Flutter** y las herramie
 1.  **Clonar el repositorio**
     Utiliza Git para descargar el proyecto desde tu repositorio:
     ```bash
-    git clone [https://github.com/VictorGomez18/evaluacion-flutter-Victor-Gomez-Jonny-Leon.git](https://github.com/VictorGomez18/evaluacion-flutter-Victor-Gomez-Jonny-Leon.git)
+    git clone https://github.com/VictorGomez18/evaluacion-flutter-Victor-Gomez-Jonny-Leon.git
     ```
 
 2.  **Navegar al directorio del proyecto**
